@@ -1,0 +1,12 @@
+name: Code
+label: Code
+icon: code
+fields:
+  language:
+    label: Language
+    type: text
+  code:
+    label: Code
+    type: textarea
+    size: large
+

@@ -1,0 +1,25 @@
+Title: Designing for Calm
+----
+Subtitle: Interfaces that breathe and don’t shout
+----
+Published_at: 2024-06-18
+----
+Excerpt: Notes on pace, whitespace, and the small interactions that help people feel in control.
+----
+Body:
+- type: text
+  content:
+    text: |
+      Calm design is generous with time. It lets people move at their own pace and never punishes careful reading.
+
+      Tactics I revisit often: fewer colors, honest motion, consistent spacing, and microcopy that sounds like a person.
+- type: divider
+- type: text
+  content:
+    text: |
+      The goal: help the important parts stand out by making the rest pleasantly quiet.
+----
+Tags: design, ux
+----
+Featured: false
+

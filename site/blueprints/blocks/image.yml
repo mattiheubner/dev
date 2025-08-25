@@ -1,0 +1,16 @@
+name: Image
+label: Image
+icon: image
+fields:
+  image:
+    label: Image
+    type: files
+    multiple: false
+    uploads: image
+  alt:
+    label: Alt text
+    type: text
+  caption:
+    label: Caption
+    type: text
+

@@ -1,0 +1,17 @@
+Title: On Quiet Design
+----
+Subtitle: The courage to leave space
+----
+Published_at: 2024-03-02
+----
+Hero: hero.svg
+----
+Excerpt: Notes on resisting ornament for its own sake and building interfaces that exhale.
+----
+Tags: design, accessibility
+----
+Text:
+Quiet design is not empty design. It’s a choice to foreground content and rhythm, to let a page *breathe*.
+
+I aim for readable line-lengths (~65ch), generous leading, and soft shadows that suggest depth, not spectacle. The result: pages that welcome rather than shout.
+

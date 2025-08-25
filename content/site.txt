@@ -1,0 +1,9 @@
+Title: Matti Heubner
+----
+Description:
+A personal space for notes, writing, and a small library. Built with care, focused on clarity and comfort.
+----
+Canonical:
+https://mattiheubner.com
+----
+

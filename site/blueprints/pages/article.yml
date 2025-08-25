@@ -1,0 +1,50 @@
+title: Article
+preset: page
+num: date
+status:
+  draft: true
+  listed: true
+fields:
+  subtitle:
+    label: Subtitle
+    type: text
+  published_at:
+    label: Published date
+    type: date
+    time: false
+    required: true
+  updated_at:
+    label: Updated date
+    type: date
+    time: false
+  hero:
+    label: Hero image
+    type: files
+    multiple: false
+    uploads: image
+  excerpt:
+    label: Excerpt
+    type: textarea
+    buttons: false
+    counter: 200
+  body:
+    label: Body
+    type: blocks
+    fieldsets:
+      - text
+      - image
+      - quote
+      - code
+      - divider
+  tags:
+    label: Tags
+    type: tags
+    separator: ,
+  canonical_url:
+    label: Canonical URL
+    type: url
+  featured:
+    label: Featured
+    type: toggle
+    default: false
+

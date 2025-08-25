@@ -1,0 +1,23 @@
+Title: Designing for the Web
+----
+Author: Mark Boulton
+----
+Status: finished
+----
+Progress: 100
+----
+Start_date: 2022-08-01
+----
+Finish_date: 2022-09-05
+----
+Rating: 4
+----
+Notes:
+- type: text
+  content:
+    text: Old friend; typographic grounding that still holds up.
+----
+Quotes:
+- quote: "Grids are the most underrated tool in web design."
+  page: 76
+

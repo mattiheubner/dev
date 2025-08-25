@@ -1,0 +1,9 @@
+name: Text
+label: Text
+icon: text
+fields:
+  text:
+    label: Text
+    type: textarea
+    size: large
+

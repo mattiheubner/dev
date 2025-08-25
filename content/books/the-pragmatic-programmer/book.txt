@@ -1,0 +1,23 @@
+Title: The Pragmatic Programmer
+----
+Author: Andrew Hunt and David Thomas
+----
+Cover: cover.svg
+----
+Status: reading
+----
+Progress: 40
+----
+Start_date: 2024-05-10
+----
+Rating:
+----
+Notes:
+- type: text
+  content:
+    text: Practical, timeless reminders about craft and ownership.
+----
+Quotes:
+- quote: "Care about your craft."
+  page: 3
+

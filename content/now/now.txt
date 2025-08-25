@@ -1,0 +1,16 @@
+Title: Now
+----
+Manual_updated_at: 2025-08-25
+----
+Text:
+- type: text
+  content:
+    text: |
+      Shipping smaller. I’m carving this site into lighter components, pruning CSS, and drafting tiny posts that take minutes — not days — to publish.
+
+      I’m also experimenting with OKLCH color scales and a leaner build step.
+- type: divider
+- type: text
+  content:
+    text: |
+      Offline: early runs, a moka pot on the stove, and a chapter of non‑fiction at lunch. Slow and steady.

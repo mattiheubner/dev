@@ -1,0 +1,18 @@
+Title: Atomic Habits
+----
+Author: James Clear
+----
+Status: reading
+----
+Progress: 35
+----
+Start_date: 2024-08-10
+----
+Rating:
+----
+Notes:
+- type: text
+  content:
+    text: |
+      Crisp, practical, and wonderfully modular. I’m borrowing the “make it obvious” pattern for publishing — lower friction, higher reps.
+

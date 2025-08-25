@@ -1,0 +1,30 @@
+title: Home
+preset: page
+fields:
+  intro:
+    label: Intro
+    type: textarea
+    size: large
+    buttons: false
+  featured_mode:
+    label: Featured posts
+    type: toggles
+    options:
+      - value: auto
+        text: Auto (latest 3)
+      - value: manual
+        text: Manual (pick 3)
+    default: auto
+    width: 1/2
+  featured_posts:
+    label: Pick posts
+    type: pages
+    query: site.find("blog").children
+    multiple: true
+    max: 3
+    width: 1/2
+  show_reading:
+    label: Show “Reading now”
+    type: toggle
+    default: true
+

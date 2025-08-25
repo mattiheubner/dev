@@ -1,0 +1,12 @@
+name: Divider
+label: Divider
+icon: dash
+fields:
+  style:
+    label: Style
+    type: select
+    options:
+      line: Line
+      space: Space
+    default: line
+

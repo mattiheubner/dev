@@ -1,0 +1,31 @@
+Title: The Design of Everyday Things
+----
+Author: Don Norman
+----
+Status: finished
+----
+Progress: 100
+----
+Start_date: 2024-05-10
+----
+Finish_date: 2024-06-01
+----
+Rating: 4.5
+----
+Notes:
+- type: text
+  content:
+    text: |
+      Still a sharp reminder that good design is about **systems** and **affordances**, not just surfaces. Favorite bits: discoverability and feedback loops.
+- type: divider
+- type: quote
+  content:
+    text: |
+      “Design is really an act of communication.”
+    citation: Don Norman
+----
+Quotes:
+- quote: |
+    The problem with the designs of most everyday things is not that they are unattractive, but that the relationship between design and function is erroneous.
+  page: 11
+

@@ -1,0 +1,8 @@
+Title: Blog
+----
+Hero: Notes on the craft, essays on web design, and occasional tinkering logs.
+----
+Per_page: 10
+----
+Tag_overview: true
+

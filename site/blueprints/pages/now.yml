@@ -1,0 +1,16 @@
+title: Now
+preset: page
+fields:
+  text:
+    label: Now content
+    type: blocks
+    fieldsets:
+      - text
+      - image
+      - quote
+      - divider
+  manual_updated_at:
+    label: Override “Last updated” date (optional)
+    type: date
+    time: false
+

@@ -1,0 +1,23 @@
+Title: Atomic Habits
+----
+Author: James Clear
+----
+Status: finished
+----
+Progress: 100
+----
+Start_date: 2023-12-01
+----
+Finish_date: 2024-01-10
+----
+Rating: 4.5
+----
+Notes:
+- type: text
+  content:
+    text: Systems over goals — a reminder I keep returning to.
+----
+Quotes:
+- quote: "You do not rise to the level of your goals. You fall to the level of your systems."
+  page: 27
+

@@ -1,0 +1,22 @@
+Title: A Boring Release Checklist
+----
+Subtitle: Calm shipping on repeat
+----
+Published_at: 2024-05-22
+----
+Excerpt: The mundane steps that prevent exciting emergencies.
+----
+Body:
+- type: text
+  content:
+    text: |
+      - Changelog entry first
+      - Small diff, small risk
+      - Rollout in the morning
+
+      Boring releases keep the weekend free.
+----
+Tags: process, dev
+----
+Featured: false
+

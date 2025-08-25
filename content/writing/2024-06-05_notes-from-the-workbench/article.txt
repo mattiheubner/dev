@@ -1,0 +1,22 @@
+Title: Notes from the Workbench
+----
+Subtitle: What I reach for lately
+----
+Published_at: 2024-06-05
+----
+Excerpt: A grab‑bag of tiny patterns that keep me moving.
+----
+Body:
+- type: text
+  content:
+    text: |
+      - Semantic HTML first
+      - Utility classes sparingly
+      - One variable per concept
+
+      Momentum comes from removing options.
+----
+Tags: craft, process
+----
+Featured: false
+

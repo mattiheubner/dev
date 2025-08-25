@@ -1,0 +1,16 @@
+Title: Build: An Unorthodox Guide to Making Things Worth Making
+----
+Author: Tony Fadell
+----
+Status: wishlist
+----
+Progress: 0
+----
+Rating:
+----
+Notes:
+- type: text
+  content:
+    text: |
+      On deck. Expecting candid stories about teams, taste, and momentum.
+

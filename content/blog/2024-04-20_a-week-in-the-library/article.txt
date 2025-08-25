@@ -1,0 +1,25 @@
+Title: A Week in the Library
+----
+Subtitle: Margins, highlights, and quiet notes
+----
+Published_at: 2024-04-20
+----
+Excerpt: An easy rhythm: one chapter at lunch, a few quotes in the evening.
+----
+Body:
+- type: text
+  content:
+    text: |
+      Reading more than scrolling usually comes down to proximity. I keep a book on the desk and a thin notebook nearby.
+
+      A highlight isn’t a tweet draft — it’s a breadcrumb for future me.
+- type: quote
+  content:
+    text: |
+      “Read what you love until you love to read.”
+    citation: Naval Ravikant
+----
+Tags: books, reading
+----
+Featured: false
+

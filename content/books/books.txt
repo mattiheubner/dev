@@ -1,0 +1,6 @@
+Title: Library
+----
+Intro: A quiet shelf of books I’m reading, finished, or eyeing next.
+----
+Default_filter: reading
+

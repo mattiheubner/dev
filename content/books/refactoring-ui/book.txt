@@ -1,0 +1,17 @@
+Title: Refactoring UI
+----
+Author: Adam Wathan and Steve Schoger
+----
+Status: wishlist
+----
+Progress: 0
+----
+Rating:
+----
+Notes:
+- type: text
+  content:
+    text: On the list to skim for pattern ideas.
+----
+Quotes:
+

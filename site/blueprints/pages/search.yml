@@ -1,0 +1,8 @@
+title: Search
+preset: page
+fields:
+  info:
+    label: Info
+    type: info
+    text: This page has no special fields. It renders a server-side search form and results.
+

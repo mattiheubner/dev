@@ -1,0 +1,8 @@
+Title: Writing
+----
+Hero: Notes and essays on design, code, and making small, sturdy sites.
+----
+Per_page: 10
+----
+Tag_overview: true
+

@@ -1,0 +1,18 @@
+title: Writing
+preset: page
+fields:
+  hero:
+    label: Intro text
+    type: textarea
+    buttons: false
+  per_page:
+    label: Posts per page
+    type: number
+    min: 1
+    max: 50
+    default: 10
+  tag_overview:
+    label: Show tag overview
+    type: toggle
+    default: true
+

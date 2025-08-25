@@ -1,0 +1,23 @@
+Title: Inclusive Components
+----
+Author: Heydon Pickering
+----
+Cover: cover.svg
+----
+Status: reading
+----
+Progress: 20
+----
+Start_date: 2024-06-01
+----
+Rating:
+----
+Notes:
+- type: text
+  content:
+    text: Re-reading patterns with keyboard and screen reader first.
+----
+Quotes:
+- quote: "Designing with accessibility in mind enhances usability for all."
+  page: 12
+

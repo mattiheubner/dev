@@ -1,0 +1,38 @@
+Title: Tiny Tools, Lasting Value
+----
+Subtitle: Small utilities that make work feel lighter
+----
+Published_at: 2024-07-02
+----
+Excerpt: A short note on choosing tools that disappear into the background and help you ship calmly, consistently.
+----
+Body:
+- type: text
+  content:
+    text: |
+      I keep a tiny toolbox. The point isn’t austerity — it’s clarity.
+
+      A handful of well‑understood tools lowers the cost of every decision. Less glue, fewer workarounds, more focus on the work itself.
+
+      When a tool becomes invisible, the craft comes forward.
+- type: quote
+  content:
+    text: |
+      “Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away.”
+    citation: Antoine de Saint‑Exupéry
+- type: divider
+- type: text
+  content:
+    text: |
+      My filter for tools:
+
+      1) Does it make the next change easier?
+      2) Can I explain it in a paragraph?
+      3) Will it still work in a year?
+----
+Tags: craft, tools, web
+----
+Featured: false
+----
+Canonical_url:
+

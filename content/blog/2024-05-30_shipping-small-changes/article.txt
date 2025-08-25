@@ -1,0 +1,31 @@
+Title: Shipping Small Changes
+----
+Subtitle: Momentum beats mood
+----
+Published_at: 2024-05-30
+----
+Excerpt: Why tiny, daily commits keep projects fun and resilient.
+----
+Body:
+- type: text
+  content:
+    text: |
+      Big releases sound exciting, but small ones actually happen. I lean on tiny PRs, boring releases, and tight scopes.
+
+      The side effects are lovely: clearer diffs, easier reviews, less stress. Most importantly — more learning per week.
+- type: code
+  content:
+    language: text
+    code: |
+      // Rule of thumb
+      If it takes > 1 hour to review, split it.
+- type: divider
+- type: text
+  content:
+    text: |
+      When the unit of progress is small, the cost of change drops. That’s when shipping becomes a habit.
+----
+Tags: process, dev
+----
+Featured: false
+

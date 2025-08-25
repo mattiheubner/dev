@@ -1,0 +1,29 @@
+Title: Notes on CSS Color
+----
+Subtitle: Modern color spaces in practice
+----
+Published_at: 2024-05-12
+----
+Excerpt: Quick references for OKLCH, contrast testing, and practical fallbacks.
+----
+Body:
+- type: text
+  content:
+    text: |
+      OKLCH is the first color space I reach for when I want predictable contrast across hues. It’s perceptually uniform-ish and maps well to how designers think: lightness, chroma, hue.
+- type: code
+  content:
+    language: css
+    code: |
+      /* Subtle, accessible foreground color */
+      :root { --ink: oklch(28% 0.04 257); }
+      body { color: var(--ink); }
+- type: text
+  content:
+    text: |
+      Fallbacks? Use a close sRGB value for older browsers. Test contrast, then test again on real screens.
+----
+Tags: css, color
+----
+Featured: false
+

@@ -1,0 +1,17 @@
+Title: Small Tools, Lasting Sites
+----
+Subtitle: Boring tech, beautiful outcomes
+----
+Published_at: 2024-05-22
+----
+Hero: hero.svg
+----
+Excerpt: A case for simple stacks — and why the quiet ones age best.
+----
+Tags: performance, kirby
+----
+Text:
+I don’t need a SPA for a blog. You probably don’t either. Kirby keeps the authoring experience joyful, and PHP keeps deployment simple.
+
+Less surface area means fewer surprises and less churn. That calm is a feature.
+

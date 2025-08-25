@@ -1,0 +1,61 @@
+title: Book
+preset: page
+fields:
+  author:
+    label: Author
+    type: text
+  cover:
+    label: Cover image
+    type: files
+    multiple: false
+    uploads: image
+  status:
+    label: Status
+    type: select
+    options:
+      reading: Reading
+      finished: Finished
+      wishlist: Wishlist
+    default: reading
+    width: 1/2
+  progress:
+    label: Progress (0–100)
+    type: range
+    min: 0
+    max: 100
+    step: 1
+    default: 0
+    width: 1/2
+  start_date:
+    label: Start date
+    type: date
+    width: 1/2
+  finish_date:
+    label: Finish date
+    type: date
+    width: 1/2
+  rating:
+    label: Rating (0–5)
+    type: number
+    min: 0
+    max: 5
+    step: .5
+    width: 1/2
+  notes:
+    label: Notes
+    type: blocks
+    fieldsets:
+      - text
+      - quote
+      - divider
+  quotes:
+    label: Quotes
+    type: structure
+    fields:
+      quote:
+        label: Quote
+        type: textarea
+      page:
+        label: Page
+        type: text
+

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <rect width="600" height="800" rx="24" fill="#245c86"/>
+  <text x="50%" y="45%" text-anchor="middle" font-size="44" font-family="system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Helvetica Neue, Arial" fill="#fff">The Pragmatic
+Programmer</text>
+  <text x="50%" y="70%" text-anchor="middle" font-size="24" font-family="system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Helvetica Neue, Arial" fill="#fff">Hunt & Thomas</text>
+</svg>
+

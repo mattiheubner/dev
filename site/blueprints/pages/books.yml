@@ -1,0 +1,16 @@
+title: Books
+preset: page
+fields:
+  intro:
+    label: Intro
+    type: textarea
+    buttons: false
+  default_filter:
+    label: Default filter
+    type: select
+    default: reading
+    options:
+      reading: Reading
+      finished: Finished
+      wishlist: Wishlist
+

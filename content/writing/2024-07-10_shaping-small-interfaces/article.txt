@@ -1,0 +1,20 @@
+Title: Shaping Small Interfaces
+----
+Subtitle: Trim first, add with intention
+----
+Published_at: 2024-07-10
+----
+Excerpt: A short approach to keep UI tidy and humane.
+----
+Body:
+- type: text
+  content:
+    text: |
+      Start with the smallest version that solves a real problem. Add only what removes friction or adds clarity.
+
+      Small interfaces are easier to maintain, teach, and enjoy.
+----
+Tags: design, ux
+----
+Featured: false
+

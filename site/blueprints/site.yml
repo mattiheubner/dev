@@ -1,0 +1,83 @@
+title: Site
+tabs:
+  content:
+    label: Site
+    sections:
+      meta:
+        type: fields
+        fields:
+          title:
+            label: Site name
+            type: text
+            width: 1/2
+          description:
+            label: Description
+            type: textarea
+            width: 1/2
+          favicon:
+            label: Favicon
+            type: files
+            multiple: false
+            uploads: image
+            layout: cards
+            image:
+              cover: contain
+          ogImage:
+            label: Default social image (OG/Twitter)
+            type: files
+            multiple: false
+            uploads: image
+            layout: cards
+          canonical:
+            label: Canonical base URL (optional)
+            type: url
+      nav:
+        type: fields
+        fields:
+          navOrder:
+            label: Navigation order
+            type: structure
+            help: Controls nav order and labels for the main nav
+            fields:
+              label:
+                label: Label
+                type: text
+              slug:
+                label: Slug (e.g. blog)
+                type: text
+      social:
+        type: fields
+        fields:
+          twitter:
+            label: Twitter/X handle or URL
+            type: text
+          github:
+            label: GitHub URL
+            type: url
+          mastodon:
+            label: Mastodon URL
+            type: url
+          linkedin:
+            label: LinkedIn URL
+            type: url
+  options:
+    label: Options
+    sections:
+      options:
+        type: fields
+        fields:
+          blogPerPage:
+            label: Blog posts per page
+            type: number
+            min: 1
+            max: 50
+            default: 10
+          themeMode:
+            label: Theme mode
+            type: select
+            options:
+              auto: Auto
+              light: Light
+              dark: Dark
+            default: auto
+

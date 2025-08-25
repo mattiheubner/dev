@@ -1,0 +1,14 @@
+Title: About
+----
+Text:
+Hi, I’m Matti — a designer/developer who enjoys quietly opinionated interfaces and tidy systems. I like making small things that last.
+
+This site is my notebook and workshop. You’ll find short notes on the craft, longer essays when something needs space, and a living library of books I’m reading.
+
+What I care about:
+
+- Simple, robust interfaces
+- Accessibility as a baseline
+- Clear language, honest motion, and good defaults
+
+Elsewhere: coffee on the desk, walks by the river, and learning in public.

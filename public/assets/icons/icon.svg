@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="32" fill="#245c86"/>
+  <circle cx="72" cy="76" r="28" fill="#fff"/>
+  <path d="M32 148c14-20 42-34 64-34s50 14 64 34" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <text x="174" y="174" font-size="32" text-anchor="end" fill="#fff" font-family="system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Helvetica Neue, Arial">MH</text>
+</svg>
+

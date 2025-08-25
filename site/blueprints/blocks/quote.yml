@@ -1,0 +1,11 @@
+name: Quote
+label: Quote
+icon: quote
+fields:
+  text:
+    label: Quote
+    type: textarea
+  cite:
+    label: Citation
+    type: text
+

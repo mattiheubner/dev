@@ -1,0 +1,23 @@
+Title: Thinking, Fast and Slow
+----
+Author: Daniel Kahneman
+----
+Status: finished
+----
+Progress: 100
+----
+Start_date: 2023-10-10
+----
+Finish_date: 2023-12-05
+----
+Rating: 4
+----
+Notes:
+- type: text
+  content:
+    text: Useful vocabulary for biases we bump into while designing.
+----
+Quotes:
+- quote: "Nothing in life is as important as you think it is while you are thinking about it."
+  page: 402
+

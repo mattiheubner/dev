@@ -1,0 +1,11 @@
+Title: Home
+----
+Intro:
+Welcome — I’m Matti. I tinker with the web, write about the craft, and keep a cozy log of books I’m reading. This site is calm, light, and intentionally small.
+
+Here you’ll find recent posts, a living Now page, and my library.
+----
+Featured_mode: auto
+----
+Show_reading: true
+

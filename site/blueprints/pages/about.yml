@@ -1,0 +1,13 @@
+title: About
+preset: page
+fields:
+  portrait:
+    label: Portrait
+    type: files
+    multiple: false
+    uploads: image
+  text:
+    label: Body
+    type: textarea
+    size: large
+
